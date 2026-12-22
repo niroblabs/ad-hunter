@@ -1,0 +1,7 @@
+# Browser artifacts and captured ad screenshots
+.playwright-mcp/
+/*.png
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
